@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
-import ProductCatalog from './components/ProductCatalog'; // Import komponen katalog baru
+import ProductCatalog from './components/ProductCatalog'; 
 import ExportWorkflow from './components/ExportWorkflow'; 
 import PackagingLogistics from './components/PackagingLogistics'; 
 import FAQ from './components/FAQ'; 

@@ -1,0 +1,10 @@
+# Izinkan semua robot pencari (Google, Bing, dll)
+User-agent: *
+Allow: /
+
+# Melarang robot masuk ke folder sistem atau aset mentah
+Disallow: /node_modules/
+Disallow: /.git/
+
+# Berikan lokasi peta website kamu (Ganti bumicharcoal.com dengan domain aslimu nanti)
+Sitemap: https://bumicharcoal.com/sitemap.xml
